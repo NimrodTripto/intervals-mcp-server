@@ -23,7 +23,8 @@ mcp_instance.py    # Shared FastMCP singleton (import this to register tools)
 server_setup.py    # Transport selection & server startup logic
 config.py          # Config dataclass + singleton loaded from env vars
 api/
-  client.py        # make_intervals_request() — all HTTP calls go here
+  client.py        # make_intervals_request() — all Intervals.icu HTTP calls go here
+  garmin.py        # garmin_get_json() / garmin_download() — Garmin Personal API (read-only)
 tools/
   activities.py    # get_activities, get_activity_details, get_activity_intervals,
                    # get_activity_streams, get_activity_histogram, get_activity_messages,
@@ -32,6 +33,7 @@ tools/
                    # delete_event, delete_events_by_date_range
   wellness.py      # get_wellness_data
   athlete.py       # get_athlete_zones
+  garmin.py        # get_garmin_daily_calories, get_garmin_strength_sets
   power_curves.py  # get_athlete_power_curves
   training_summary.py # get_training_summary
   custom_items.py  # get_custom_items, get_custom_item_by_id, create_custom_item,
@@ -87,6 +89,7 @@ cp .env.example .env
 | `API_KEY` | Yes | Your Intervals.icu API key |
 | `ATHLETE_ID` | Yes | Your athlete ID: digits (e.g. `123456`) or `i`-prefixed (e.g. `i123456`) |
 | `INTERVALS_API_BASE_URL` | No | Defaults to `https://intervals.icu/api/v1` |
+| `GARMIN_PERSONAL_API_KEY` | No | Garmin Connect Personal API key, used by the `get_garmin_*` tools only |
 | `MCP_TRANSPORT` | No | `stdio` (default), `sse`, `http`, or `streamable-http` |
 | `FASTMCP_HOST` | No | Bind host for HTTP transport (default `127.0.0.1`) |
 | `MCP_CLIENT_ID` | No | OAuth client ID. Must match what is entered in Claude.ai's connector settings. |

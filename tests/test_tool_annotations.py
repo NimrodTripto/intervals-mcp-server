@@ -20,6 +20,7 @@ import intervals_mcp_server.tools.events  # noqa: E402, F401
 import intervals_mcp_server.tools.wellness  # noqa: E402, F401
 import intervals_mcp_server.tools.custom_items  # noqa: E402, F401
 import intervals_mcp_server.tools.athlete  # noqa: E402, F401
+import intervals_mcp_server.tools.garmin  # noqa: E402, F401
 import intervals_mcp_server.tools.power_curves  # noqa: E402, F401
 import intervals_mcp_server.tools.training_summary  # noqa: E402, F401
 import intervals_mcp_server.tools.workout_library  # noqa: E402, F401
@@ -103,6 +104,16 @@ EXPECTED_ANNOTATIONS = {
     },
     "get_athlete_zones": {
         "title": "Get Athlete Zones",
+        "readOnlyHint": True,
+        "destructiveHint": False,
+    },
+    "get_garmin_daily_calories": {
+        "title": "Get Garmin Daily Calories",
+        "readOnlyHint": True,
+        "destructiveHint": False,
+    },
+    "get_garmin_strength_sets": {
+        "title": "Get Garmin Strength Sets",
         "readOnlyHint": True,
         "destructiveHint": False,
     },

@@ -108,6 +108,8 @@ AVAILABLE TOOLS
   get_activity_intervals    Interval breakdown for a structured activity.
   get_activity_streams      Raw time-series streams (power, HR, cadence etc).
   get_wellness_data         Daily wellness entries (HRV, sleep, weight etc).
+  get_garmin_daily_calories Garmin total, resting and active kcal per day.
+  get_garmin_strength_sets  Exercises, reps and weights of strength workouts.
   get_events                Calendar events — planned workouts, races, notes.
   get_event_by_id           Single event detail.
   add_or_update_event       Create or update a planned workout on the calendar.

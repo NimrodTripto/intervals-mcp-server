@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Garmin Connect Personal API tools: `get_garmin_daily_calories` and
+  `get_garmin_strength_sets`. Optional; they need `GARMIN_PERSONAL_API_KEY`.
 - OAuth 2.0 (authorization code + PKCE) for the HTTP transport. Optional; activates
   only when `MCP_CLIENT_ID` and `MCP_CLIENT_SECRET` are set (`MCP_SERVER_URL` required
   for discovery). stdio transport is unaffected.

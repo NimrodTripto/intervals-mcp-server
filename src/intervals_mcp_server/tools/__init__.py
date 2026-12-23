@@ -55,6 +55,10 @@ from intervals_mcp_server.tools.events import (  # noqa: F401
     get_events,
     get_races,
 )
+from intervals_mcp_server.tools.garmin import (  # noqa: F401
+    get_garmin_daily_calories,
+    get_garmin_strength_sets,
+)
 from intervals_mcp_server.tools.athlete import get_athlete_zones  # noqa: F401
 from intervals_mcp_server.tools.training_plan import (  # noqa: F401
     apply_plan_changes,
